@@ -24,3 +24,4 @@ else
 	echo "OK: AWS_DEFAULT_REGION is set"
 fi
 
+#TODO: add more check later
