@@ -1,1 +1,1 @@
-echo 'rebase drill running'
+# Rebase drill usage
